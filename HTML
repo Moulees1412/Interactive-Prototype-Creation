@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive App Prototype</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="login" class="screen active">
+    <h2>Login</h2>
+    <input type="text" placeholder="Username">
+    <input type="password" placeholder="Password">
+    <button onclick="showScreen('home')">Login</button>
+</div>
+
+<div id="home" class="screen">
+    <h2>Home</h2>
+    <button onclick="showScreen('profile')">Profile</button>
+    <button onclick="showScreen('settings')">Settings</button>
+    <button onclick="showScreen('login')">Logout</button>
+</div>
+
+<div id="profile" class="screen">
+    <h2>Profile</h2>
+    <p>Welcome to your profile.</p>
+    <button onclick="showScreen('home')">Back</button>
+</div>
+
+<div id="settings" class="screen">
+    <h2>Settings</h2>
+    <p>App settings go here.</p>
+    <button onclick="showScreen('home')">Back</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
